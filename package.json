@@ -1,0 +1,23 @@
+{
+  "name": "solsticio-tejedor-de-cielos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Solsticio: El Tejedor de Cielos — Aventura 3D original de alquimia climática en tiempo real, vuelo en ala-vela, navegación oceánica y coloso celeste sobre el motor Mundos 3D.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js",
+    "test": "node --test test/*.test.js",
+    "empaquetar": "node tools/empaquetar.mjs"
+  },
+  "dependencies": {
+    "@dgreenheck/ez-tree": "^1.1.0",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "sharp": "0.35.6",
+    "three": "0.187.0"
+  }
+}

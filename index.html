@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Solsticio">
+  <meta name="theme-color" content="#e9b95c">
+  <title>Solsticio: El Tejedor de Cielos</title>
+  <meta name="description" content="Aventura 3D original de alquimia climática en tiempo real, vuelo en ala-vela, navegación oceánica y coloso celeste sobre el motor Mundos 3D.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='26' fill='%230b1220' stroke='%23f0c264' stroke-width='4'/><path d='M32 10 L37 27 L54 32 L37 37 L32 54 L27 37 L10 32 L27 27 Z' fill='%23f0c264'/></svg>">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/solsticio.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+</head>
+<body>
+  <div id="vista"></div>
+  <div id="arranque">
+    <div class="sol-loader-ring"></div>
+    <div>Despertando el Archipiélago…</div>
+  </div>
+  <!-- Scripts clásicos del motor Mundos 3D (orden obligatorio, ver js/runtime.js) -->
+  <script src="js/escenario-core.js"></script>
+  <script src="js/rally-disenado.js"></script>
+  <script src="js/pradera-atlas.js"></script>
+  <script src="js/texturas-lib.js"></script>
+  <script src="js/catalogo-rpg.js"></script>
+  <script src="js/almacen.js"></script>
+  <script type="module" src="juego/main.js"></script>
+</body>
+</html>

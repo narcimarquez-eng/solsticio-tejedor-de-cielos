@@ -1,0 +1,525 @@
+{
+  "name": "El Archipiélago del Solsticio",
+  "size": 512,
+  "res": 257,
+  "biome": "templado",
+  "skyboxPreset": "volumetric_clouds",
+  "rockStyle": "stratified",
+  "mapEdge": "open",
+  "grassDensity": 0.85,
+  "grassHeight": 1.25,
+  "wildPlants": 0.72,
+  "wildlife": 0.6,
+  "atmosphere": {
+    "timeOfDay": 16.2,
+    "sunAzimuth": 215,
+    "exposure": 1.06,
+    "sunIntensity": 1.18,
+    "ambientLight": 1.02,
+    "fogDensity": 0.13,
+    "clouds": 0.44,
+    "wind": 0.42,
+    "weather": "despejado",
+    "realisticWeather": true
+  },
+  "water": {
+    "active": true,
+    "level": 0,
+    "color": "#125c78",
+    "ocean": {
+      "windSpeed": 8,
+      "windDirection": 210,
+      "choppiness": 0.85,
+      "swell": 0.75
+    }
+  },
+  "terrain": {
+    "preset": "plains",
+    "seed": 42,
+    "reliefScale": 1,
+    "zones": [
+      {
+        "mode": "coast",
+        "closed": true,
+        "level": 0,
+        "depth": 13,
+        "shelf": 38,
+        "beach": 18,
+        "height": 6,
+        "irregular": 0.14,
+        "seed": 11,
+        "points": [
+          [0, -68],
+          [56, -54],
+          [78, -6],
+          [74, 52],
+          [42, 86],
+          [-26, 86],
+          [-68, 56],
+          [-76, 4],
+          [-56, -48]
+        ]
+      },
+      {
+        "mode": "island",
+        "level": 0,
+        "depth": 12,
+        "shelf": 32,
+        "beach": 18,
+        "height": 11,
+        "irregular": 0.12,
+        "seed": 21,
+        "points": [
+          [98, -28],
+          [148, -46],
+          [194, -22],
+          [198, 28],
+          [170, 62],
+          [116, 54],
+          [92, 16]
+        ]
+      },
+      {
+        "mode": "island",
+        "level": 0,
+        "depth": 12,
+        "shelf": 30,
+        "beach": 16,
+        "height": 12,
+        "irregular": 0.11,
+        "seed": 31,
+        "points": [
+          [-192, -48],
+          [-112, -48],
+          [-92, 8],
+          [-104, 62],
+          [-156, 74],
+          [-198, 46],
+          [-208, -4]
+        ]
+      },
+      {
+        "mode": "island",
+        "level": 0,
+        "depth": 13,
+        "shelf": 28,
+        "beach": 14,
+        "height": 14,
+        "irregular": 0.15,
+        "seed": 41,
+        "points": [
+          [-158, 134],
+          [-110, 122],
+          [-78, 146],
+          [-84, 188],
+          [-128, 202],
+          [-162, 178]
+        ]
+      },
+      {
+        "mode": "island",
+        "level": 0,
+        "depth": 14,
+        "shelf": 30,
+        "beach": 12,
+        "height": 12,
+        "irregular": 0.16,
+        "seed": 51,
+        "points": [
+          [-46, -196],
+          [22, -206],
+          [66, -176],
+          [56, -126],
+          [6, -114],
+          [-42, -134],
+          [-56, -166]
+        ]
+      },
+      {
+        "mode": "flatten",
+        "pos": { "x": 0, "z": -6 },
+        "radius": 44,
+        "targetHeight": 24
+      },
+      {
+        "mode": "ramp",
+        "pos": { "x": 0, "z": 24 },
+        "to": { "x": 0, "z": 66 },
+        "width": 22,
+        "fromHeight": 24,
+        "toHeight": 14
+      },
+      {
+        "mode": "flatten",
+        "pos": { "x": 0, "z": 64 },
+        "radius": 18,
+        "targetHeight": 14
+      },
+      {
+        "mode": "ramp",
+        "pos": { "x": 14, "z": 58 },
+        "to": { "x": 64, "z": 84 },
+        "width": 28,
+        "fromHeight": 13.5,
+        "toHeight": 1.6
+      },
+      {
+        "mode": "flatten",
+        "pos": { "x": 148, "z": 8 },
+        "radius": 44,
+        "targetHeight": 16
+      },
+      {
+        "mode": "cliff",
+        "pos": { "x": 182, "z": -28 },
+        "radius": 24,
+        "height": 14,
+        "talud": 0.22,
+        "irregular": 0.12
+      },
+      {
+        "mode": "flatten",
+        "pos": { "x": -148, "z": 28 },
+        "radius": 42,
+        "targetHeight": 11.5
+      },
+      {
+        "mode": "cliff",
+        "pos": { "x": -148, "z": -36 },
+        "radius": 34,
+        "height": 23,
+        "talud": 0.08,
+        "irregular": 0.06
+      },
+      {
+        "mode": "cliff",
+        "pos": { "x": -192, "z": -8 },
+        "radius": 24,
+        "height": 18,
+        "talud": 0.16,
+        "irregular": 0.12
+      },
+      {
+        "mode": "cliff",
+        "pos": { "x": -104, "z": -8 },
+        "radius": 22,
+        "height": 16,
+        "talud": 0.18,
+        "irregular": 0.12
+      },
+      {
+        "mode": "flatten",
+        "pos": { "x": -118, "z": 160 },
+        "radius": 30,
+        "targetHeight": 22
+      },
+      {
+        "mode": "cliff",
+        "pos": { "x": -138, "z": 146 },
+        "radius": 16,
+        "height": 8,
+        "talud": 0.22,
+        "irregular": 0.1
+      },
+      {
+        "mode": "flatten",
+        "pos": { "x": 8, "z": -162 },
+        "radius": 36,
+        "targetHeight": 15
+      },
+      {
+        "mode": "cliff",
+        "pos": { "x": 42, "z": -182 },
+        "radius": 22,
+        "height": 14,
+        "talud": 0.14,
+        "irregular": 0.14
+      },
+      {
+        "mode": "cliff",
+        "pos": { "x": -34, "z": -178 },
+        "radius": 20,
+        "height": 13,
+        "talud": 0.16,
+        "irregular": 0.14
+      },
+      {
+        "mode": "smooth",
+        "pos": { "x": 56, "z": 78 },
+        "radius": 34,
+        "strength": 0.92
+      },
+      {
+        "mode": "smooth",
+        "pos": { "x": 42, "z": 72 },
+        "radius": 24,
+        "strength": 0.85
+      }
+    ]
+  },
+  "pois": [
+    {
+      "id": "inicio",
+      "type": "spawn",
+      "pos": { "x": 0, "z": 58 },
+      "rotation": 180
+    },
+    {
+      "id": "hoguera_cumbre",
+      "type": "campfire",
+      "pos": { "x": -11, "z": 46 },
+      "scale": 1.05,
+      "rotation": 25
+    },
+    {
+      "id": "observatorio",
+      "type": "stone_circle",
+      "pos": { "x": 0, "z": -6 },
+      "scale": 1.35,
+      "rotation": 0
+    },
+    {
+      "id": "arco_alba",
+      "type": "stone_arch",
+      "pos": { "x": 0, "z": 26 },
+      "scale": 1.05,
+      "rotation": 0,
+      "style": "mossy"
+    },
+    {
+      "id": "muelle_sur",
+      "type": "structure",
+      "kind": "pasarela",
+      "length": 18,
+      "pos": { "x": 62, "z": 84 },
+      "rotation": 115
+    },
+    {
+      "id": "santuario_solar",
+      "type": "shrine",
+      "pos": { "x": 168, "z": 8 },
+      "scale": 1.2,
+      "rotation": 270
+    },
+    {
+      "id": "arco_solar",
+      "type": "stone_arch",
+      "pos": { "x": 118, "z": 8 },
+      "scale": 0.95,
+      "rotation": 90,
+      "style": "sandstone"
+    },
+    {
+      "id": "afloramiento_solar",
+      "type": "outcrop",
+      "style": "sandstone",
+      "pos": { "x": 168, "z": -24 },
+      "scale": 1.1,
+      "rotation": 200
+    },
+    {
+      "id": "cascada_espejo",
+      "type": "waterfall",
+      "pos": { "x": -148, "z": -4 },
+      "rotation": 0,
+      "height": 22,
+      "width": 10,
+      "realistic": true,
+      "snapToCliff": false
+    },
+    {
+      "id": "lago_espejo",
+      "type": "lake",
+      "pos": { "x": -148, "z": 22 },
+      "radius": 18,
+      "waterDepth": 3.2,
+      "realistic": true,
+      "keepCliffs": true,
+      "color": "#1e8894"
+    },
+    {
+      "id": "pasarela_cala",
+      "type": "structure",
+      "kind": "pasarela",
+      "length": 24,
+      "pos": { "x": -148, "z": 40 },
+      "rotation": 0
+    },
+    {
+      "id": "cenador_cala",
+      "type": "structure",
+      "kind": "cenador",
+      "pos": { "x": -120, "z": 42 },
+      "rotation": 235
+    },
+    {
+      "id": "molino_vientos",
+      "type": "windmill",
+      "pos": { "x": -118, "z": 158 },
+      "scale": 1.15,
+      "rotation": 35
+    },
+    {
+      "id": "torre_islote",
+      "type": "watchtower",
+      "pos": { "x": -136, "z": 146 },
+      "scale": 1.0,
+      "rotation": 45
+    },
+    {
+      "id": "arco_mar",
+      "type": "stone_arch",
+      "pos": { "x": -96, "z": 150 },
+      "scale": 0.9,
+      "rotation": 125,
+      "style": "mossy"
+    },
+    {
+      "id": "caldera_fumarola",
+      "type": "lava_vent",
+      "pos": { "x": 8, "z": -162 },
+      "scale": 1.35,
+      "rotation": 0
+    },
+    {
+      "id": "ruinas_caldera",
+      "type": "ruin",
+      "pos": { "x": 8, "z": -186 },
+      "scale": 1.2,
+      "rotation": 0
+    },
+    {
+      "id": "cristales_caldera",
+      "type": "crystals",
+      "pos": { "x": -22, "z": -158 },
+      "scale": 1.15,
+      "props": { "color": "amatista", "cantidad": 8, "tam": 1.5, "luz": true }
+    },
+    {
+      "id": "cristales_cala",
+      "type": "crystals",
+      "pos": { "x": -174, "z": 18 },
+      "scale": 1.05,
+      "props": { "color": "mithril", "cantidad": 7, "tam": 1.35, "luz": true }
+    },
+    {
+      "id": "bosque_central_o",
+      "type": "forest",
+      "pos": { "x": -44, "z": 12 },
+      "props": { "radius": 24, "density": 0.55 }
+    },
+    {
+      "id": "bosque_central_e",
+      "type": "forest",
+      "pos": { "x": 46, "z": -6 },
+      "props": { "radius": 22, "density": 0.5 }
+    },
+    {
+      "id": "bosque_solar",
+      "type": "forest",
+      "pos": { "x": 146, "z": 42 },
+      "props": { "radius": 20, "density": 0.45 }
+    },
+    {
+      "id": "bosque_cala",
+      "type": "forest",
+      "pos": { "x": -180, "z": 50 },
+      "props": { "radius": 18, "density": 0.52 }
+    },
+    {
+      "id": "pradera_central",
+      "type": "flower_meadow",
+      "pos": { "x": 20, "z": 36 },
+      "props": { "radius": 18, "densidad": 1 }
+    },
+    {
+      "id": "pradera_solar",
+      "type": "flower_meadow",
+      "pos": { "x": 142, "z": -16 },
+      "props": { "radius": 16, "densidad": 1 }
+    },
+    {
+      "id": "ciervos_valle",
+      "type": "wildlife",
+      "species": "deer",
+      "count": 4,
+      "pos": { "x": -34, "z": 34 },
+      "props": { "radio": 18 }
+    },
+    {
+      "id": "zorros_solar",
+      "type": "wildlife",
+      "species": "fox",
+      "count": 3,
+      "pos": { "x": 134, "z": 24 },
+      "props": { "radio": 16 }
+    },
+    {
+      "id": "aves_islote",
+      "type": "wildlife",
+      "species": "birds",
+      "count": 16,
+      "pos": { "x": -118, "z": 160 },
+      "props": { "radio": 38, "altura": 22 }
+    },
+    {
+      "id": "aves_observatorio",
+      "type": "wildlife",
+      "species": "birds",
+      "count": 14,
+      "pos": { "x": 0, "z": -6 },
+      "props": { "radio": 44, "altura": 26 }
+    }
+  ],
+  "paint": [
+    { "material": "sand", "pos": { "x": 58, "z": 80 }, "radius": 26, "soft": 10 },
+    { "material": "ash", "pos": { "x": 8, "z": -162 }, "radius": 52, "soft": 16 },
+    { "material": "slate", "pos": { "x": 42, "z": -182 }, "radius": 28, "soft": 10 },
+    { "material": "slate", "pos": { "x": -34, "z": -178 }, "radius": 26, "soft": 10 },
+    { "material": "sandstone", "pos": { "x": 148, "z": 8 }, "radius": 38, "soft": 14 },
+    { "material": "moss", "pos": { "x": -148, "z": 22 }, "radius": 34, "soft": 12 },
+    { "vegetation": "flowers", "density": 0.9, "pos": { "x": 0, "z": -6 }, "radius": 24, "soft": 8 },
+    { "vegetation": "flowers", "density": 0.85, "pos": { "x": -118, "z": 160 }, "radius": 20, "soft": 8 }
+  ],
+  "paths": [
+    {
+      "id": "senda_observatorio",
+      "name": "Senda del Observatorio",
+      "style": "cobblestone",
+      "width": 4,
+      "points": [
+        { "x": 0, "z": 58 },
+        { "x": 0, "z": 26 },
+        { "x": 0, "z": -6 }
+      ]
+    },
+    {
+      "id": "senda_embarcadero",
+      "name": "Senda de la Playa",
+      "style": "dirt",
+      "width": 3.5,
+      "points": [
+        { "x": 0, "z": 58 },
+        { "x": 28, "z": 66 },
+        { "x": 54, "z": 78 }
+      ]
+    },
+    {
+      "id": "senda_solar",
+      "name": "Calzada de los Espejos",
+      "style": "stone",
+      "width": 3.5,
+      "points": [
+        { "x": 112, "z": 8 },
+        { "x": 140, "z": 8 },
+        { "x": 166, "z": 8 }
+      ]
+    }
+  ],
+  "cameras": {
+    "hero": {
+      "pos": [38, 42, 108],
+      "lookAt": [0, 22, -4]
+    }
+  }
+}

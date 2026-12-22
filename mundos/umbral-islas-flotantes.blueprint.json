@@ -1,0 +1,247 @@
+{
+  "name": "El Umbral de las Islas Flotantes",
+  "size": 320,
+  "res": 193,
+  "biome": "tropical",
+  "skyboxPreset": "pandora_golden",
+  "rockStyle": "slate",
+  "mapEdge": "open",
+  "grassDensity": 0.78,
+  "grassHeight": 1.15,
+  "wildPlants": 0.68,
+  "wildlife": 0,
+  "atmosphere": {
+    "timeOfDay": 16.5,
+    "sunAzimuth": 38,
+    "exposure": 1.06,
+    "sunIntensity": 1.16,
+    "ambientLight": 1.06,
+    "fogDensity": 0.14,
+    "clouds": 0.44,
+    "wind": 0.35,
+    "weather": "despejado",
+    "realisticWeather": true
+  },
+  "water": {
+    "active": false
+  },
+  "terrain": {
+    "preset": "plains",
+    "seed": 108,
+    "reliefScale": 1,
+    "zones": [
+      {
+        "mode": "coast",
+        "closed": true,
+        "level": -2,
+        "depth": 26,
+        "shelf": 14,
+        "beach": 10,
+        "height": 28,
+        "irregular": 0.12,
+        "seed": 77,
+        "points": [
+          [0, -64],
+          [48, -48],
+          [66, 0],
+          [48, 48],
+          [0, 64],
+          [-48, 48],
+          [-66, 0],
+          [-48, -48]
+        ]
+      },
+      {
+        "mode": "flatten",
+        "pos": { "x": 0, "z": 0 },
+        "radius": 58,
+        "targetHeight": 28
+      },
+      {
+        "mode": "island",
+        "level": -2,
+        "depth": 26,
+        "shelf": 10,
+        "beach": 8,
+        "height": 28,
+        "irregular": 0.18,
+        "seed": 81,
+        "points": [
+          [-114, -76],
+          [-84, -82],
+          [-72, -56],
+          [-94, -36],
+          [-118, -50]
+        ]
+      },
+      {
+        "mode": "island",
+        "level": -2,
+        "depth": 26,
+        "shelf": 10,
+        "beach": 8,
+        "height": 34,
+        "irregular": 0.18,
+        "seed": 82,
+        "points": [
+          [76, -80],
+          [112, -78],
+          [120, -48],
+          [94, -34],
+          [72, -56]
+        ]
+      },
+      {
+        "mode": "island",
+        "level": -2,
+        "depth": 26,
+        "shelf": 10,
+        "beach": 8,
+        "height": 24,
+        "irregular": 0.18,
+        "seed": 83,
+        "points": [
+          [-116, 46],
+          [-84, 38],
+          [-74, 68],
+          [-98, 86],
+          [-120, 68]
+        ]
+      },
+      {
+        "mode": "island",
+        "level": -2,
+        "depth": 26,
+        "shelf": 10,
+        "beach": 8,
+        "height": 30,
+        "irregular": 0.18,
+        "seed": 84,
+        "points": [
+          [74, 46],
+          [108, 38],
+          [118, 66],
+          [96, 86],
+          [72, 68]
+        ]
+      }
+    ]
+  },
+  "pois": [
+    {
+      "id": "inicio_cielo",
+      "type": "spawn",
+      "pos": { "x": 0, "z": 46 },
+      "rotation": 180
+    },
+    {
+      "id": "altar_solsticio",
+      "type": "stone_circle",
+      "pos": { "x": 0, "z": 0 },
+      "scale": 1.65,
+      "rotation": 0
+    },
+    {
+      "id": "arco_norte",
+      "type": "stone_arch",
+      "pos": { "x": 0, "z": -46 },
+      "scale": 1.25,
+      "rotation": 0,
+      "style": "mossy"
+    },
+    {
+      "id": "arco_sur",
+      "type": "stone_arch",
+      "pos": { "x": 0, "z": 36 },
+      "scale": 1.05,
+      "rotation": 0,
+      "style": "mossy"
+    },
+    {
+      "id": "ruinas_este",
+      "type": "ruin",
+      "pos": { "x": 42, "z": 0 },
+      "scale": 1.15,
+      "rotation": 270
+    },
+    {
+      "id": "ruinas_oeste",
+      "type": "ruin",
+      "pos": { "x": -42, "z": 0 },
+      "scale": 1.15,
+      "rotation": 90
+    },
+    {
+      "id": "cristales_norte",
+      "type": "crystals",
+      "pos": { "x": -22, "z": -30 },
+      "scale": 1.35,
+      "props": { "color": "mithril", "cantidad": 8, "tam": 1.6, "luz": true }
+    },
+    {
+      "id": "cristales_sur",
+      "type": "crystals",
+      "pos": { "x": 22, "z": -30 },
+      "scale": 1.35,
+      "props": { "color": "amatista", "cantidad": 8, "tam": 1.6, "luz": true }
+    },
+    {
+      "id": "bosque_este",
+      "type": "forest",
+      "pos": { "x": 96, "z": -56 },
+      "props": { "radius": 14, "density": 0.6 }
+    },
+    {
+      "id": "bosque_oeste",
+      "type": "forest",
+      "pos": { "x": -96, "z": 62 },
+      "props": { "radius": 14, "density": 0.6 }
+    },
+    {
+      "id": "pradera_cielo",
+      "type": "flower_meadow",
+      "pos": { "x": 0, "z": 0 },
+      "props": { "radius": 38, "densidad": 1 }
+    },
+    {
+      "id": "aves_cielo",
+      "type": "wildlife",
+      "species": "birds",
+      "count": 20,
+      "pos": { "x": 0, "z": 0 },
+      "props": { "radio": 68, "altura": 38 }
+    }
+  ],
+  "paint": [
+    { "material": "tiles", "pos": { "x": 0, "z": 0 }, "radius": 16, "soft": 5 },
+    { "vegetation": "flowers", "density": 0.9, "pos": { "x": 0, "z": 0 }, "radius": 36, "soft": 10 }
+  ],
+  "paths": [
+    {
+      "id": "calzada_sur",
+      "name": "Calzada Sur",
+      "style": "cobblestone",
+      "width": 4.2,
+      "points": [
+        { "x": 0, "z": 48 },
+        { "x": 0, "z": 20 }
+      ]
+    },
+    {
+      "id": "calzada_norte",
+      "name": "Calzada Norte",
+      "style": "cobblestone",
+      "width": 4.2,
+      "points": [
+        { "x": 0, "z": -20 },
+        { "x": 0, "z": -46 }
+      ]
+    }
+  ],
+  "cameras": {
+    "hero": {
+      "pos": [44, 52, 76],
+      "lookAt": [0, 32, -8]
+    }
+  }
+}

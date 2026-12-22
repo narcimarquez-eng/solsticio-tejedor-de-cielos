@@ -1,0 +1,11 @@
+{
+  "name": "Solsticio: El Tejedor de Cielos",
+  "short_name": "Solsticio",
+  "description": "Aventura 3D de alquimia climática en tiempo real, vuelo en ala-vela, navegación oceánica y coloso celeste.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070c14",
+  "theme_color": "#e9b95c",
+  "icons": []
+}
